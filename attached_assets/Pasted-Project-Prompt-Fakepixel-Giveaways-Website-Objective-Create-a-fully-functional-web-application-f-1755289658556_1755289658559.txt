@@ -1,0 +1,107 @@
+Project Prompt – Fakepixel Giveaways Website
+
+Objective:
+Create a fully functional web application for the Fakepixel Giveaways Discord server. The site should manage users, staff roles, active members, updates, contributions, and provide a clean contact interface. The application must be secure, error-free, and ready to deploy without reliance on external secrets (e.g., Replit secrets).
+
+1. Authentication:
+
+Implement a login page using Discord OAuth2.
+
+OAuth2 URI:
+
+https://discord.com/oauth2/authorize?client_id=1401262869752057966&response_type=code&redirect_uri=https%3A%2F%2F4aada8ff-0152-4959-95cb-723d7dd8edd0-00-3pd4jju4md6r6.picard.replit.dev%2Fcallback&integration_type=0&scope=identify+applications.commands+email
+
+
+Bot client secret: -SmUMGuto2nxdE36OV47ATo8p7gP_B6u
+
+Only authenticated users will access the dashboard and staff sections.
+
+2. Staff Roles and Permissions:
+Fetch users from Discord based on roles:
+
+Role	Discord Role ID	Notes
+Owner	1296065345424986183	Founders – appear first in best staff chart
+Co Owner	1336379731330994247	
+Main Admin	1379147275346907297	Can edit contributions and updates
+Developer	1383482472368439376	
+Admin	1246460181110460417	
+Manager	1381282844667543572	
+Trial Admin	1268912992225984573	
+Moderator	1268911588992225280	
+Helper	1246460406055178260	
+Assistant Helper	1274780898222669999	
+
+Features:
+
+Display staff in a chart sorted by role hierarchy.
+
+Multiple users per role are supported.
+
+Owners should always appear in "Best Staff."
+
+Only Main Admins can edit contributions and updates.
+
+Admin sections are visible only to authorized roles.
+
+3. Home Page:
+
+Show Active Members (real-time from Discord).
+
+Show Total Members, Total Staff, and Server Age (2-year period).
+
+Remove unnecessary awards or legacy placeholders.
+
+Name displayed prominently: Fakepixel Giveaways.
+
+Include sections: updates, contributions, and announcements.
+
+4. Updates & Contributions:
+
+Admin-only Add/Edit buttons for updates and contributions.
+
+Only authenticated Discord users with appropriate roles can see and interact with these features.
+
+Provide templates for adding content to ensure clean, professional display.
+
+Ensure content is dynamically displayed after adding or editing.
+
+5. Contact Page:
+
+Display the following:
+
+Email: xjnavaty@gmail.com
+
+Discord Server: https://discord.gg/We6pY3TARP
+
+Incoming messages via email should follow a clean, professional template.
+
+6. Footer & Branding:
+
+Remove generic organizational placeholders.
+
+Keep only:
+
+© 2025 Fakepixel Giveaways. All rights reserved.
+
+
+7. Buttons & Logic:
+
+All buttons should be fully functional (navigation, updates, contribution submission, etc.).
+
+No hard-coded secrets in Replit or client-side code.
+
+Prevent any runtime errors; include full error handling.
+
+8. General Requirements:
+
+Multiple pages for content (Home, Updates, Contributions, Staff, Contact).
+
+Mobile-friendly and responsive design.
+
+Clean, professional UI reflecting Fakepixel Giveaways branding.
+
+Ensure real-time data fetching from Discord API where applicable.
+
+Strict role-based access control for admin actions.
+
+If you want, I can also rewrite this into a developer-ready instruction set with exact UI sections, button logic, and API call plan so that a programmer could build it without ambiguity. This would turn it into a fully actionable spec.
